@@ -8,7 +8,7 @@ const FPS = 30;
 const defaultShortProps: DrifterVideoProps = {
   mode: 'short',
   video_format: 'silent_tutorial',
-  ui_style: 'n8n',
+  ui_style: 'notion',
   hook: 'Stop connecting uncleaned prompts to your CRM',
   cta: 'Save this for your next workflow build.',
   chapters: [
@@ -16,7 +16,7 @@ const defaultShortProps: DrifterVideoProps = {
       id: 'ch_01',
       title: 'Add a Guardrail Before AI',
       duration_sec: 5,
-      ui_style: 'n8n',
+      ui_style: 'minimal_dark',
       lines: [
         'Filter blank inputs before the LLM node',
         'Strip dashes and lock Drifter naming',
